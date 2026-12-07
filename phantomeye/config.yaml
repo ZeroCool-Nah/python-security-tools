@@ -1,0 +1,24 @@
+# PhantomEye Configuration
+
+webhooks:
+  telegram:
+    enabled: false
+    bot_token: ""          # e.g. 123456:ABC-DEF...
+    chat_id: ""            # e.g. 987654321
+
+  discord:
+    enabled: false
+    webhook_url: ""        # full Discord webhook URL
+
+dashboard:
+  enabled: true
+  port: 9090
+
+server:
+  host: "0.0.0.0"
+  default_port: 8080
+  redirect_after_capture: true
+
+logging:
+  save_jsonl: true
+  print_to_terminal: true
