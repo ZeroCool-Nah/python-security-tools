@@ -12,7 +12,15 @@ The projects are organized into different categories based on their purpose:
 - **Network Security:** Small tools for understanding network communication, checking ports, and performing basic network-related tasks.
 - **Security Automation:** Python scripts designed to simplify repetitive tasks and demonstrate basic security automation.
 - **Cybersecurity Fundamentals:** Beginner-friendly implementations of common security concepts and attack simulations in controlled environments.
+  
+```
+python-security-tools/
+│
+├── README.md
+│
+├── phantomeye-phishing/
 
+```
 Each project includes its source code and, where appropriate, explanations of its functionality, implementation, and the cybersecurity concepts behind it.
 
 ## Technologies & Tools
